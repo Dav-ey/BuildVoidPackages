@@ -1,0 +1,27 @@
+diff --git a/static/style.css b/static/style.css
+index 24dfaad..91837f1 100644
+--- a/static/style.css
++++ b/static/style.css
+@@ -1384,14 +1384,14 @@
+     display: grid;
+     transition: 0.2s background;
+     grid-template:
+-        "post_score post_header post_thumbnail" auto
+-        "post_score post_title  post_thumbnail" 1fr
+-        "post_score post_media  post_thumbnail" auto
+-        "post_score post_body   post_thumbnail" auto
+-        "post_score post_poll   post_thumbnail" auto
+-        "post_score post_notification post_thumbnail" auto
+-        "post_score post_footer post_thumbnail" auto
+-        / minmax(40px, auto) minmax(0, 1fr) fit-content(min(20%, 152px));
++        "post_thumbnail post_score post_header"  auto
++        "post_thumbnail post_title post_title"   1fr
++        "post_thumbnail post_media post_media"   auto
++        "post_thumbnail post_body post_body"     auto
++        "post_thumbnail post_poll post_poll"     auto
++        "post_thumbnail post_notification post_notification" auto
++        "post_thumbnail post_footer post_footer" auto
++        / fit-content(min(20%, 152px)) minmax(40px, auto) minmax(0, 1fr);
+ }
+
+ .post:not(:last-child) {

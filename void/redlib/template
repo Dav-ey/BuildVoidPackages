@@ -1,0 +1,17 @@
+# Template file for 'redlib'
+pkgname=redlib
+version=0.40.0
+revision=1
+build_style=cargo
+hostmakedepends="pkg-config cmake clang"
+makedepends="libzstd-devel"
+short_desc="An alternative private front-end to Reddit, with its origins in Libreddit"
+maintainer="Orphaned <orphan@voidlinux.org>"
+license="AGPL-3.0-only"
+homepage="https://github.com/Nachtalb/redlib"
+distfiles="https://github.com/Nachtalb/redlib/archive/refs/tags/2026.1123.1.tar.gz"
+checksum=e60e27eea072b6b42381a9ba8db28996192806dee62d3d4f58da0519e2e3c20f
+
+post_install() {
+	vlicense LICENSE
+}
